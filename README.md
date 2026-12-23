@@ -6,13 +6,14 @@ Bản website tĩnh đã chuẩn bị để triển khai bằng GitHub Pages. Tr
 
 - `index.html` — trang giới thiệu, nút Chơi trực tuyến.
 - `tro-choi.html` — ứng dụng 35 trò chơi (một file HTML tự chứa phần lớn tài nguyên).
-- `assets/` — ảnh minh họa và poster.
-- `video/` — video teaser giới thiệu.
+- `classroom_hero.jpg` và `poster_goc_tro_choi_1920x1080.jpg` — ảnh minh họa và poster.
+- `video_gioi_thieu_16s.mp4` — video teaser giới thiệu.
 - `huong-dan.html` — hướng dẫn sử dụng.
 - `goi-tinh-nang-va-dich-vu.html` — đề xuất tính năng/dịch vụ, chưa phải bảng giá chính thức.
 - `quyen-rieng-tu.html` — ghi chú xử lý dữ liệu.
 - `kich-ban-video-demo.md` — kịch bản quay demo thao tác thật.
 - `.nojekyll` — yêu cầu Pages phục vụ nguyên trạng các tệp tĩnh.
+- `.github/workflows/deploy.yml` — tự động triển khai website bằng GitHub Actions.
 
 ## Đưa website lên GitHub Pages
 
@@ -22,9 +23,9 @@ Bản website tĩnh đã chuẩn bị để triển khai bằng GitHub Pages. Tr
 4. Upload các tệp và thư mục đó vào **root** của repository. Kiểm tra `index.html` nằm ngay ở cấp đầu tiên của repository, cạnh `tro-choi.html`.
 5. Commit thay đổi lên nhánh `main`.
 6. Vào **Settings → Pages**.
-7. Trong **Build and deployment**, chọn **Deploy from a branch**.
-8. Chọn branch `main`, folder `/(root)`, rồi nhấn **Save**.
-9. Mở URL Pages mà GitHub hiển thị. Link trò chơi trực tiếp sẽ là `<URL-trang-chu>/tro-choi.html`.
+7. Trong **Build and deployment → Source**, chọn **GitHub Actions**.
+8. Workflow `.github/workflows/deploy.yml` sẽ tự động triển khai khi có commit lên `main`.
+9. Mở **Actions** để kiểm tra workflow; sau khi hoàn tất, mở **Settings → Pages → Visit site**. Link trò chơi trực tiếp sẽ là `<URL-trang-chu>/tro-choi.html`.
 
 Tài liệu chính thức: https://docs.github.com/en/pages/quickstart và https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
