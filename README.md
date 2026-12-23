@@ -13,7 +13,6 @@ Bản website tĩnh đã chuẩn bị để triển khai bằng GitHub Pages. Tr
 - `quyen-rieng-tu.html` — ghi chú xử lý dữ liệu.
 - `kich-ban-video-demo.md` — kịch bản quay demo thao tác thật.
 - `.nojekyll` — yêu cầu Pages phục vụ nguyên trạng các tệp tĩnh.
-- `.github/workflows/deploy.yml` — tự động triển khai website bằng GitHub Actions.
 
 ## Đưa website lên GitHub Pages
 
@@ -23,9 +22,9 @@ Bản website tĩnh đã chuẩn bị để triển khai bằng GitHub Pages. Tr
 4. Upload các tệp và thư mục đó vào **root** của repository. Kiểm tra `index.html` nằm ngay ở cấp đầu tiên của repository, cạnh `tro-choi.html`.
 5. Commit thay đổi lên nhánh `main`.
 6. Vào **Settings → Pages**.
-7. Trong **Build and deployment → Source**, chọn **GitHub Actions**.
-8. Workflow `.github/workflows/deploy.yml` sẽ tự động triển khai khi có commit lên `main`.
-9. Mở **Actions** để kiểm tra workflow; sau khi hoàn tất, mở **Settings → Pages → Visit site**. Link trò chơi trực tiếp sẽ là `<URL-trang-chu>/tro-choi.html`.
+7. Trong **Build and deployment → Source**, chọn **Deploy from a branch**.
+8. Ở **Branch**, chọn `main`; ở thư mục, chọn `/(root)`, rồi nhấn **Save**.
+9. Mở **Settings → Pages → Visit site** sau khi GitHub xuất bản xong. Mỗi lần cập nhật và commit lên `main`, GitHub Pages sẽ tự cập nhật website. Link trò chơi trực tiếp sẽ là `<URL-trang-chu>/tro-choi.html`.
 
 Tài liệu chính thức: https://docs.github.com/en/pages/quickstart và https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
