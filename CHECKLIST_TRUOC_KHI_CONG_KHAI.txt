@@ -1,0 +1,9 @@
+CHECKLIST TRUOC KHI CONG KHAI
+
+[ ] Xem lai repository khong co ten/anh/danh sach hoc sinh that.
+[ ] Xem lai tai nguyen Kenney va Freesound goc; chua xac minh day du.
+[ ] Thu index.html va tro-choi.html tren Chrome/Edge.
+[ ] Thu camera tren HTTPS va dong y quyen camera.
+[ ] Thu danh sach ten va bo cau hoi tren domain Pages.
+[ ] Nho rang du lieu localStorage tren ban file:// khong tu chuyen sang domain Pages.
+[ ] Khong tuyen bo app co dong bo cloud/tai khoan/luu tren server.
