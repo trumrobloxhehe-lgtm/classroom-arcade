@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trumrobloxhehe-lgtm.github.io/classroom-arcade/sitemap.xml
